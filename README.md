@@ -1,10 +1,6 @@
-# spike-and-wave-detection in MATLAB
+# Spike and retinal wave detection in MATLAB
 
 MATLAB scripts that detect and measure events in neural recordings, from single action potentials to waves of activity across the developing retina.
-
-| Project | Data | Analysis |
-| --- | --- | --- |
-| [Spikes and retinal waves](spiking-and-retinal-waves) | Intracellular recording from a *Drosophila* descending neuron; calcium imaging of retinal waves | Threshold detection, firing rates, spike waveform averaging, width at half-maximum |
 
 ## Spikes in a *Drosophila* descending neuron
 
