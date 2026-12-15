@@ -4,7 +4,7 @@ Two short analyses that use threshold crossings to find events in continuous rec
 
 ## Data
 
-The recordings were collected by other researchers and are not included. The scripts expect these files in `data/`:
+The recordings are in [`data`](data) and are shared here with permission. The retinal recordings are courtesy of Dr. Alexandre Tiriac, and the descending neuron recording was also collected by other researchers.
 
 | File | Contents |
 | --- | --- |
