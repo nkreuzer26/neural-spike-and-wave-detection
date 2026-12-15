@@ -1,4 +1,4 @@
-# Neural data analysis in MATLAB
+# spike-and-wave-detection in MATLAB
 
 MATLAB scripts that detect and measure events in neural recordings, from single action potentials to waves of activity across the developing retina.
 
